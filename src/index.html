@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es" >
+<head>
+  <meta charset="UTF-8">
+  <title> Happy birthday</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+	<div class="card" id="miElemento"> <!--Aaqui se pone la musica que se hizo con js-->
+		<div class="imgBox">
+			<div class="bark"></div>
+			<img src="imagenes/3.png">   <!--Esta es la imgen que sale al principio (300X400)-->
+		</div>
+		<div class="details">
+			<h4 class="color3">¡FELIZ CUMPLEAÑOS!</h2>
+		
+			<p></p>En este día tan especial quiero desearte un cumpleaños lleno de amor, alegría y momentos que llenen tu corazón de felicidad. Eres una persona maravillosa y mereces todo lo mejor en este día y siempre. Estoy agradecida por tenerte como amigo y por compartir tantos momentos especiales juntos. Te quiero muchísimo y deseo que este día sea tan hermoso como tú lo mereces. 
+			<p class="text-right">¡Besos y abrazos!</p>
+			<p class="text-right">DiiLu ♥</p>
+		</div>
+	</div>
+	<audio id="miAudio" preload="auto"> 
+		<source src="music/hb.mp3" type="audio/mpeg" >
+	</audio>
+
+	<!--<div id="miElemento"> Pasa el ratón por aquí</div>-->
+
+	<script>
+	const miElemento = document.getElementById("miElemento");
+	const miAudio = document.getElementById("miAudio");
+	miElemento.addEventListener("mouseenter", function() {
+		miAudio.play();
+	});
+	miElemento.addEventListener("mouseleave", function() {
+    miAudio.pause();
+    miAudio.currentTime = 0; // Opcional: reinicia el audio al salir
+	});
+	</script>
+</body>
+</html>
